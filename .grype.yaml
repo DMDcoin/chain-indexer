@@ -1,0 +1,23 @@
+ignore:
+  # ethereumjs-wallet and web3-eth-accounts only use uuid v4, advisory is for v3/v5/v6 with buf
+  - vulnerability: GHSA-w5hq-g745-h8pq
+    package:
+      name: uuid
+      version: 8.3.2
+  - vulnerability: GHSA-w5hq-g745-h8pq
+    package:
+      name: uuid
+      version: 9.0.1
+  # only used by eth-lib's provider module, which is never loaded
+  - vulnerability: GHSA-qr28-fpjm-wq7f
+    package:
+      name: decode-uri-component
+      version: 0.2.2
+  - vulnerability: GHSA-vcc3-ghjq-m6fr
+    package:
+      name: decode-uri-component
+      version: 0.2.2
+  # busybox ash and awk, ash only runs the fixed entrypoint.sh, no fix yet
+  - vulnerability: CVE-2026-38753
+  - vulnerability: CVE-2026-38754
+  - vulnerability: CVE-2026-38755

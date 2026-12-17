@@ -26,14 +26,24 @@
     "ethereumjs-wallet": "^1.0.2",
     "moment": "^2.29.4",
     "ts-command-line-args": "^2.3.1",
-    "web3": "1.10",
-    "web3-core": "1.10"
+    "web3-core": "1.10",
+    "web3-eth": "1.10",
+    "web3-utils": "1.10"
   },
   "devDependencies": {
     "@typechain/web3-v1": "^6.0.7",
     "@types/node": "^24.10.0",
     "ts-node": "^10.9.1",
     "typechain": "^8.3.2",
-    "typescript": "^4.8.4"
+    "typescript": "^4.8.4",
+    "web3": "1.10"
+  },
+  "overrides": {
+    "ethjs-unit": {
+      "bn.js": "^4.12.3"
+    },
+    "number-to-bn": {
+      "bn.js": "^4.12.3"
+    }
   }
 }

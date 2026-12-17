@@ -1,5 +1,5 @@
 
-import Web3 from 'web3';
+import Web3 from './web3';
 import fs from 'fs';
 
 import { generateAddressesFromSeed } from './utils';
@@ -341,7 +341,6 @@ export class ConfigManager {
 
         const addedWalletAccount = result.eth.accounts.wallet.add(addAddress);
         result.eth.defaultAccount = addedWalletAccount.address;
-        result.defaultAccount = addedWalletAccount.address;
 
         // console.log('default account: ', addedWalletAccount.address);
 
